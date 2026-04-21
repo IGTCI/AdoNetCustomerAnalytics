@@ -122,7 +122,7 @@ AdoNetCustomerAnalytics/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AdoNetCustomerAnalytics.git
+git clone https://github.com/IGTCI/AdoNetCustomerAnalytics.git
 cd AdoNetCustomerAnalytics
 ```
 
